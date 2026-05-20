@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recent Listings - Local Job Connector</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-50 font-sans min-h-screen flex flex-col justify-between">
+
+    <header class="bg-white text-gray-700 font-sans shadow-sm border-b border-gray-100 sticky top-0 z-50">
+  <div class="container mx-auto flex flex-wrap p-4 flex-col md:flex-row items-center justify-between">
+    
+    <a href="index.html" class="flex title-font font-bold items-center text-gray-900 mb-4 md:mb-0 space-x-3 tracking-tight group">
+      <div class="w-11 h-11 bg-[#d4ebd8] rounded-lg flex items-center justify-center p-1.5 shadow-sm border border-[#b2dbb9]">
+        <img src="balochistan.jpg" alt="Logo" class="w-full h-full object-cover rounded">
+      </div>
+      <div class="flex flex-col leading-tight">
+        <span class="text-lg font-black tracking-wider text-gray-900 uppercase">Local Job</span>
+        <span class="text-sm font-bold text-[#14532d] tracking-widest uppercase -mt-1">Connector</span>
+      </div>
+    </a>
+
+    <nav class="md:ml-auto md:mr-auto flex flex-wrap items-center text-sm font-bold tracking-wide justify-center space-x-1 md:space-x-6">
+      <a href="index.html" class="text-gray-600 hover:text-[#14532d] px-1 py-1 transition duration-200">HOME</a>
+      <a href="recent-listings.html" class="text-gray-600 hover:text-[#14532d] px-1 py-1 transition duration-200">FIND JOBS</a>
+      <a href="categories.html" class="text-gray-600 hover:text-[#14532d] px-1 py-1 transition duration-200">CATEGORIES</a>
+      <a href="post-job.html" class="text-gray-600 hover:text-[#14532d] px-1 py-1 transition duration-200">POST A JOB</a>
+    </nav>
+
+    <div class="flex items-center space-x-4 mt-4 md:mt-0 text-xs">
+      <a href="login.html" class="text-[#14532d] font-extrabold uppercase tracking-wider text-sm hover:underline py-0.5 px-2">LOGIN</a>
+      <div class="h-8 w-[1px] bg-gray-200 hidden sm:block"></div>
+      <a href="signup.html" class="bg-[#14532d] text-white font-extrabold uppercase tracking-wider text-sm px-4 py-1.5 rounded-md hover:bg-[#1b5e20] transition duration-300 shadow-sm">SIGNUP</a>
+    </div>
+
+  </div>
+</header>
+    <section class="relative bg-cover bg-center py-12 px-4" 
+             style="background-image: linear-gradient(to bottom, rgba(20, 83, 45, 0.92), rgba(27, 94, 32, 0.85)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1500&q=80');">
+      <div class="max-w-3xl mx-auto text-center text-white">
+        <h1 class="text-3xl md:text-4xl font-black tracking-tight uppercase mb-2">Recent Job Listings</h1>
+        <p class="text-xs font-bold text-emerald-100 uppercase tracking-widest">The latest employment updates and openings in Quetta city</p>
+      </div>
+    </section>
+
+    <main class="container mx-auto px-4 py-12 max-w-4xl flex-grow">
+      
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between mb-8 pb-4 border-b border-gray-200 gap-4">
+        <div>
+          <h2 class="text-sm font-black text-gray-900 uppercase tracking-widest">Live Vacancies Grid</h2>
+          <p class="text-[11px] font-bold text-gray-400 uppercase tracking-wider mt-0.5">Showing verified positions sorted by date</p>
+        </div>
+        
+        <div class="flex flex-wrap gap-2 text-xs font-black tracking-wider uppercase">
+          <span class="bg-[#14532d] text-white px-3 py-1.5 rounded-lg shadow-xs">All Jobs</span>
+          <span class="bg-white text-gray-600 border border-gray-200 hover:border-[#14532d] px-3 py-1.5 rounded-lg cursor-pointer transition">Full Time</span>
+          <span class="bg-white text-gray-600 border border-gray-200 hover:border-[#14532d] px-3 py-1.5 rounded-lg cursor-pointer transition">Part Time / Tuition</span>
+        </div>
+      </div>
+
+      <div class="space-y-4">
+
+        <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100 hover:border-[#14532d] transition duration-300 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 group">
+          <div class="flex items-start space-x-4">
+            <div class="w-12 h-12 bg-amber-50 rounded-xl flex items-center justify-center text-xl font-bold border border-amber-100 shrink-0">
+              🎓
+            </div>
+            <div>
+              <span class="text-[10px] font-black text-[#14532d] bg-[#d4ebd8] px-2 py-0.5 rounded uppercase tracking-widest">Education</span>
+              <h3 class="text-base font-black text-gray-900 uppercase tracking-tight mt-1 group-hover:text-[#14532d] transition">Mathematics Senior Teacher</h3>
+              <p class="text-xs font-bold text-gray-500 uppercase tracking-wider mt-0.5">Brite Kids Public High School</p>
+              
+              <div class="flex flex-wrap gap-x-4 gap-y-1 mt-3 text-xs font-semibold text-gray-600">
+                <span class="flex items-center"><span class="text-[#14532d] mr-1">📍</span> Sariab Road, Quetta</span>
+                <span class="flex items-center"><span class="text-[#14532d] mr-1">💰</span> 30,000 - 45,000 PKR</span>
+              </div>
+            </div>
+          </div>
+          <div class="w-full sm:w-auto flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-4 sm:pt-0 border-gray-100">
+            <span class="text-[10px] font-black text-emerald-700 uppercase tracking-widest bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-100">Full Time</span>
+            <a href="tel:03418033035" class="bg-[#14532d] hover:bg-[#1b5e20] text-white text-[11px] font-black uppercase tracking-widest px-4 py-2.5 rounded-xl transition shadow-sm">Apply Now</a>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100 hover:border-[#14532d] transition duration-300 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 group">
+          <div class="flex items-start space-x-4">
+            <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-xl font-bold border border-blue-100 shrink-0">
+              💻
+            </div>
+            <div>
+              <span class="text-[10px] font-black text-blue-600 bg-blue-50 px-2 py-0.5 rounded uppercase tracking-widest">Technical / IT</span>
+              <h3 class="text-base font-black text-gray-900 uppercase tracking-tight mt-1 group-hover:text-[#14532d] transition">Junior Frontend Developer (Tailwind)</h3>
+              <p class="text-xs font-bold text-gray-500 uppercase tracking-wider mt-0.5">Ziddi Stationery Digital Team</p>
+              
+              <div class="flex flex-wrap gap-x-4 gap-y-1 mt-3 text-xs font-semibold text-gray-600">
+                <span class="flex items-center"><span class="text-[#14532d] mr-1">📍</span> Master Colony, Quetta</span>
+                <span class="flex items-center"><span class="text-[#14532d] mr-1">💰</span> 40,000 - 55,000 PKR</span>
+              </div>
+            </div>
+          </div>
+          <div class="w-full sm:w-auto flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-4 sm:pt-0 border-gray-100">
+            <span class="text-[10px] font-black text-purple-700 uppercase tracking-widest bg-purple-50 px-2.5 py-1 rounded-full border border-purple-100">Hybrid</span>
+            <a href="tel:03344405306" class="bg-[#14532d] hover:bg-[#1b5e20] text-white text-[11px] font-black uppercase tracking-widest px-4 py-2.5 rounded-xl transition shadow-sm">Apply Now</a>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100 hover:border-[#14532d] transition duration-300 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 group">
+          <div class="flex items-start space-x-4">
+            <div class="w-12 h-12 bg-emerald-50 rounded-xl flex items-center justify-center text-xl font-bold border border-emerald-100 shrink-0">
+              🏪
+            </div>
+            <div>
+              <span class="text-[10px] font-black text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded uppercase tracking-widest">Retail & Shop</span>
+              <h3 class="text-base font-black text-gray-900 uppercase tracking-tight mt-1 group-hover:text-[#14532d] transition">Store Assistant / Cashier</h3>
+              <p class="text-xs font-bold text-gray-500 uppercase tracking-wider mt-0.5">Master Mobile Repairing & Sales</p>
+              
+              <div class="flex flex-wrap gap-x-4 gap-y-1 mt-3 text-xs font-semibold text-gray-600">
+                <span class="flex items-center"><span class="text-[#14532d] mr-1">📍</span> Jinnah Road, Quetta</span>
+                <span class="flex items-center"><span class="text-[#14532d] mr-1">💰</span> 20,000 - 25,000 PKR</span>
+              </div>
+            </div>
+          </div>
+          <div class="w-full sm:w-auto flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-4 sm:pt-0 border-gray-100">
+            <span class="text-[10px] font-black text-amber-700 uppercase tracking-widest bg-amber-50 px-2.5 py-1 rounded-full border border-amber-100">Part Time</span>
+            <a href="tel:03418033035" class="bg-[#14532d] hover:bg-[#1b5e20] text-white text-[11px] font-black uppercase tracking-widest px-4 py-2.5 rounded-xl transition shadow-sm">Apply Now</a>
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+
+    <footer class="bg-white py-6 border-t border-gray-100 text-center">
+      <p class="text-xs font-bold text-gray-400 uppercase tracking-widest">
+        &copy; 2026 Local Job Connector. Realtime listings enabled.
+      </p>
+    </footer>
+
+  </body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - Local Job Connector</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-50 font-sans flex items-center justify-center min-h-screen relative bg-cover bg-center py-12"
+        style="background-image: linear-gradient(to bottom, rgba(244, 249, 245, 0.90), rgba(255, 255, 255, 0.85)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1500&q=80');">
+
+    <div class="w-full max-w-md bg-white p-8 rounded-2xl shadow-xl border border-gray-100 mx-4 relative z-10">
+      
+      <div class="mb-6">
+        <a href="index.html" class="inline-flex items-center text-xs font-black text-[#14532d] uppercase tracking-widest hover:underline space-x-1">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+          </svg>
+          <span>Back to Home</span>
+        </a>
+      </div>
+
+      <div class="text-center mb-6">
+        <div class="w-12 h-12 bg-[#d4ebd8] rounded-xl flex items-center justify-center p-2 mx-auto mb-3 border border-[#b2dbb9]">
+          <img src="balochistan.jpg" alt="Logo" class="w-full h-full object-cover rounded">
+        </div>
+        <h2 class="text-2xl font-black text-gray-900 tracking-tight uppercase">Create Account</h2>
+        <p class="text-xs font-bold text-gray-500 uppercase tracking-wider mt-1">Join the network and find local options</p>
+      </div>
+
+      <form action="#" method="POST" class="space-y-4">
+        
+        <div>
+          <label class="block text-xs font-black text-gray-700 uppercase tracking-wider mb-2">Full Name</label>
+          <input type="text" required placeholder="Faheem Muhammad" 
+                 class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl text-sm font-medium focus:outline-none focus:border-[#14532d] focus:bg-white transition placeholder-gray-400 text-gray-800">
+        </div>
+
+        <div>
+          <label class="block text-xs font-black text-gray-700 uppercase tracking-wider mb-2">Email Address</label>
+          <input type="email" required placeholder="name@example.com" 
+                 class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl text-sm font-medium focus:outline-none focus:border-[#14532d] focus:bg-white transition placeholder-gray-400 text-gray-800">
+        </div>
+
+        <div>
+          <label class="block text-xs font-black text-gray-700 uppercase tracking-wider mb-2">Register As</label>
+          <select class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl text-sm font-bold focus:outline-none focus:border-[#14532d] focus:bg-white transition text-gray-700 uppercase tracking-wide">
+            <option value="seeker">Job Seeker (Talent)</option>
+            <option value="employer">Employer (Company / School)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-black text-gray-700 uppercase tracking-wider mb-2">Password</label>
+          <input type="password" required placeholder="Minimum 8 characters" 
+                 class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl text-sm font-medium focus:outline-none focus:border-[#14532d] focus:bg-white transition placeholder-gray-400 text-gray-800">
+        </div>
+
+        <div class="flex items-start pt-1">
+          <input id="terms" name="terms" type="checkbox" required
+                 class="h-4 w-4 mt-0.5 text-[#14532d] focus:ring-[#14532d] border-gray-300 rounded accent-[#14532d]">
+          <label for="terms" class="ml-2 block text-xs font-bold text-gray-600 uppercase tracking-wider leading-normal select-none">
+            I agree to the <a href="#" class="text-[#14532d] underline">Terms of Service</a> and Privacy Policy.
+          </label>
+        </div>
+
+        <div class="pt-2">
+          <button type="submit" 
+                  class="w-full bg-[#14532d] hover:bg-[#1b5e20] text-white font-black tracking-widest text-xs uppercase py-3.5 rounded-xl transition duration-300 shadow-md">
+            Register Now
+          </button>
+        </div>
+
+      </form>
+
+      <div class="mt-6 text-center border-t border-gray-100 pt-5">
+        <p class="text-xs font-bold text-gray-500 uppercase tracking-wider">
+          Already have an account? 
+          <a href="login.html" class="text-[#14532d] font-black hover:underline ml-1">Login Here</a>
+        </p>
+      </div>
+
+    </div>
+  </body>
+</html>
